@@ -1,0 +1,23 @@
+# Task List - AstroLive Responsive Website Redesign
+
+- [x] Phase 1: Core Layout Transition
+    - [x] Create `MainLayout.jsx` with responsive Sidebar/Header/BottomNav
+    - [x] Refactor `App.jsx` to use `MainLayout`
+    - [x] Remove `MobileFrame.jsx` dependencies
+    - [x] Update `Header.jsx` and `BottomNav.jsx` for responsive states
+- [x] Phase 2: Screen Redesign (Responsive Grids)
+    - [x] Redesign `HomeScreen.jsx` (3-column dashboard on desktop)
+    - [x] Redesign `KundaliScreen.jsx` (Side-by-side birth chart layout)
+    - [x] Redesign `AiChatScreen.jsx` (Contextual sidebar for desktop chat)
+    - [x] Redesign `MatchingScreen.jsx`, `HoroscopeScreen.jsx`, `ExpertsScreen.jsx`, `NumerologyScreen.jsx`
+    - [x] Enhance `NumerologyScreen.jsx` with Interactive Name Decoder and Pythagorean breakdown
+- [x] Phase 3: Visual Polish & Engagement
+    - [x] Standardize Glassmorphism and Cosmic gradients across all cards
+    - [x] Polish Modals (`NotificationModal`, `DailyCheckInModal`, `WalletModal`)
+    - [x] Enhance "Habit Loop" banners (Morning Prediction/Evening Reflection)
+    - [x] Fine-tune typography and animations
+- [x] Phase 4: Verification
+    - [x] Test all responsive breakpoints (Mobile/Tablet/Desktop)
+    - [x] Verify functional integrity (Calculations, Chat)
+    - [x] Remove all sound effects and related UI/utilities
+    - [x] Run final build check
